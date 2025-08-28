@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "1IjmehSK5ElQ5sX3sap7fmBqMT4jF7tMvHP4SChxWJ8=",
+  "Source": "GestorSolicitud.API",
+  "BasePath": "_content/GestorSolicitud.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,17 @@
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\bin\Debug\net8.0\GestorSolicitud.Infrastructure.deps.json
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\bin\Debug\net8.0\GestorSolicitud.Infrastructure.runtimeconfig.json
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\bin\Debug\net8.0\GestorSolicitud.Infrastructure.dll
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\bin\Debug\net8.0\GestorSolicitud.Infrastructure.pdb
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\bin\Debug\net8.0\GestorSolicitud.Domain.dll
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\bin\Debug\net8.0\GestorSolicitud.Domain.pdb
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\GestorSolicitud.Infrastructure.csproj.AssemblyReference.cache
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\GestorSolicitud.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\GestorSolicitud.Infrastructure.AssemblyInfoInputs.cache
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\GestorSolicitud.Infrastructure.AssemblyInfo.cs
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\GestorSolicitud.Infrastructure.csproj.CoreCompileInputs.cache
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\GestorSo.3ED7DAFF.Up2Date
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\GestorSolicitud.Infrastructure.dll
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\refint\GestorSolicitud.Infrastructure.dll
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\GestorSolicitud.Infrastructure.pdb
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\GestorSolicitud.Infrastructure.genruntimeconfig.cache
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Infrastructure\obj\Debug\net8.0\ref\GestorSolicitud.Infrastructure.dll

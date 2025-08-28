@@ -1,0 +1,76 @@
+<div class="home-container">
+    <!-- Encabezado -->
+  <header class="header">
+    <div class="logo">
+      <img src="/img/logo.png" alt="Logo" />
+    </div>
+    <h1 class="title">Administrador de Solicitudes</h1>
+    <div class="user-info">
+      <span>Bienvenido, {{ username }}</span>
+      <button class="btn-logout" (click)="cerrarSesion()">Cerrar Sesión</button>
+    </div>
+  </header>
+  <button (click)="toggleEliminadas()">
+    {{ verEliminadas ? 'Ver Activas' : 'Ver Eliminadas' }}
+  </button>
+
+  <!-- Tabla solicitudes activas -->
+  
+  <table class="table table-striped table-bordered" *ngIf="!verEliminadas">
+    <thead>
+      <tr>
+        <th>Código</th>
+        <th>Detalle de la Solicitud</th>
+        <th>Usuario Solicitante</th> 
+        <th>Fecha Registro</th>              
+        <th>¿Ha sido modificado?</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let s of solicitudes">
+        <td>{{ s.codSolicitud }}</td>
+        <td>{{ s.descDetalle }}</td>
+        <td>{{ s.idUsuarioRegistro }}</td>   
+        <td>{{ s.fecRegistro | date:'short' }}</td>             
+        <td>{{ s.flgModificado == 1 ? 'Sí' : 'No' }}</td>
+        <td>
+          <div class="action-icons">
+              <i class="bi bi-pencil-square text-primary" (click)="editarSolicitud(s.idSolicitud)"></i>
+              <i class="bi bi-trash text-danger" (click)="eliminarSolicitud(s.idSolicitud)"></i>
+            </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  
+
+  <!-- Tabla solicitudes eliminadas -->
+  <table *ngIf="verEliminadas">
+    <thead>
+      <tr>
+        <th>Código</th>
+        <th>Detalle de la solicitud</th>
+        <th>Usuario Solicitante</th>  
+        <th>Usuario que eliminó</th>
+        <th>Motivo de eliminación</th>   
+        <th>Fecha de eliminación</th>                           
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let se of solicitudesEliminadas">
+        <td>{{ se.codSolicitud }}</td>
+        <td>{{ se.descDetalle }}</td>
+        <td>{{ se.idUsuarioRegistro }}</td>
+        <td>{{ se.idUsuarioEliminacion }}</td>   
+        <td>{{ se.descMotivoEliminacion }}</td>   
+        <td>{{ se.fecEliminacion | date:'short'}}</td>                         
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Botón flotante -->
+<button class="btn-create" (click)="crearSolicitud()">
+  Crear Solicitud
+</button>

@@ -1,0 +1,15 @@
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\bin\Debug\net8.0\GestorSolicitud.Application.deps.json
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\bin\Debug\net8.0\GestorSolicitud.Application.dll
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\bin\Debug\net8.0\GestorSolicitud.Application.pdb
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\bin\Debug\net8.0\GestorSolicitud.Domain.dll
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\bin\Debug\net8.0\GestorSolicitud.Domain.pdb
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\GestorSolicitud.Application.csproj.AssemblyReference.cache
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\GestorSolicitud.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\GestorSolicitud.Application.AssemblyInfoInputs.cache
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\GestorSolicitud.Application.AssemblyInfo.cs
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\GestorSolicitud.Application.csproj.CoreCompileInputs.cache
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\GestorSo.8B76C326.Up2Date
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\GestorSolicitud.Application.dll
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\refint\GestorSolicitud.Application.dll
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\GestorSolicitud.Application.pdb
+D:\dev_CajaIca\GestorSolicitud\GestorSolicitud.Application\obj\Debug\net8.0\ref\GestorSolicitud.Application.dll

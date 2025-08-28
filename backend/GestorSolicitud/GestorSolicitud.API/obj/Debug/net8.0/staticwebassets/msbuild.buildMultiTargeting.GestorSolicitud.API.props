@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\GestorSolicitud.API.props" />
+</Project>
